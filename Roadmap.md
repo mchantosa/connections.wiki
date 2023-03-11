@@ -1,5 +1,3 @@
-# Roadmap
-
 Add push, pull, complete buttons to contact pages  
 
 Use rich text for note taking:
